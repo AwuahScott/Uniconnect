@@ -1,0 +1,408 @@
+/* =========================================================================
+  DASHBOARD STYLES
+   ========================================================================= */
+
+/* Dashboard Stats */
+.dashboard__stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+    margin: 2rem 0 3rem;
+}
+
+.stat__card {
+    background: var(--color-primary-variant);
+    padding: 1.5rem;
+    border-radius: var(--card-border-radius-2);
+    transition: var(--transition);
+}
+
+.stat__card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.stat__icon {
+    width: 3rem;
+    height: 3rem;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    color: var(--color-success);
+}
+
+.stat__info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 0.3rem;
+    color: var(--color-white);
+}
+
+.stat__info p {
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.stat__info small {
+    color: var(--color-gray-200);
+    font-size: 0.8rem;
+}
+
+/* Activity Sections */
+.dashboard__activity {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.activity__section {
+    background: var(--color-primary-variant);
+    padding: 1.5rem;
+    border-radius: var(--card-border-radius-2);
+}
+
+.section__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.section__header h3 {
+    color: var(--color-white);
+}
+
+/* Projects List */
+.projects__list {
+    display: grid;
+    gap: 1rem;
+}
+
+.project__card {
+    background: var(--color-primary-light);
+    padding: 1.2rem;
+    border-radius: var(--card-border-radius-1);
+    transition: var(--transition);
+}
+
+.project__card:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.project__meta {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+}
+
+.project__status {
+    padding: 0.2rem 0.6rem;
+    border-radius: 1rem;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.project__status.active {
+    background: var(--color-success-light);
+    color: var(--color-success);
+}
+
+.project__status.draft {
+    background: var(--color-warning-light);
+    color: var(--color-warning);
+}
+
+.project__card h4 {
+    margin-bottom: 0.5rem;
+    color: var(--color-white);
+}
+
+.project__card p {
+    font-size: 0.9rem;
+    color: var(--color-gray-200);
+    margin-bottom: 1rem;
+}
+
+.project__footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--color-gray-200);
+}
+
+/* Events List */
+.events__list {
+    display: grid;
+    gap: 1rem;
+}
+
+.event__card {
+    display: flex;
+    background: var(--color-primary-light);
+    padding: 1rem;
+    border-radius: var(--card-border-radius-1);
+    transition: var(--transition);
+}
+
+.event__card:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.event__date {
+    background: var(--color-success);
+    color: var(--color-white);
+    padding: 0.5rem 1rem;
+    border-radius: var(--card-border-radius-1);
+    text-align: center;
+    margin-right: 1rem;
+    min-width: 3.5rem;
+}
+
+.event__month {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.event__day {
+    display: block;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.event__info h4 {
+    color: var(--color-white);
+    margin-bottom: 0.3rem;
+}
+
+.event__info p {
+    font-size: 0.8rem;
+    color: var(--color-gray-200);
+    margin-bottom: 0.3rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Quick Actions */
+.dashboard__quick-actions {
+    background: var(--color-primary-variant);
+    padding: 1.5rem;
+    border-radius: var(--card-border-radius-2);
+    margin-bottom: 2rem;
+}
+
+.actions__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.action__card {
+    background: var(--color-primary-light);
+    padding: 1.5rem;
+    border-radius: var(--card-border-radius-1);
+    text-align: center;
+    transition: var(--transition);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.action__card:hover {
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateY(-3px);
+}
+
+.action__card i {
+    font-size: 1.8rem;
+    color: var(--color-success);
+}
+
+.action__card span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+
+/* Notification Icons Styles */
+.nav__icon {
+  position: relative;
+  margin-right: 1rem;
+}
+
+.nav__icon a {
+  font-size: 1.3rem;
+  color: var(--color-white);
+  transition: var(--transition);
+}
+
+.nav__icon a:hover {
+  color: var(--color-success);
+}
+
+.notification-count {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background: var(--color-danger);
+  color: var(--color-white);
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.7rem;
+  font-weight: 600;
+}
+
+/* Dropdown for messages/notifications */
+.notification-dropdown {
+  position: absolute;
+  top: 140%;
+  right: 0;
+  width: 350px;
+  background: var(--color-primary-variant);
+  border-radius: var(--card-border-radius-2);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.3);
+  z-index: 100;
+  visibility: hidden;
+  opacity: 0;
+  transition: var(--transition);
+  max-height: 400px;
+  overflow-y: auto;
+}
+
+.notification-dropdown.show {
+  visibility: visible;
+  opacity: 1;
+}
+
+.notification-header {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-gray-700);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notification-header h4 {
+  margin: 0;
+}
+
+.notification-item {
+  padding: 1rem;
+  border-bottom: 1px solid var(--color-gray-700);
+  transition: var(--transition);
+}
+
+.notification-item:hover {
+  background: var(--color-gray-900);
+}
+
+.notification-item.unread {
+  background: rgba(0, 196, 118, 0.1);
+}
+
+.notification-item p {
+  margin: 0.3rem 0;
+  font-size: 0.9rem;
+}
+
+.notification-time {
+  font-size: 0.8rem;
+  color: var(--color-gray-200);
+}
+
+.notification-footer {
+  padding: 0.8rem;
+  text-align: center;
+}
+
+/* =========================================================================
+  RESPONSIVE DASHBOARD
+   ========================================================================= */
+
+@media screen and (max-width: 1024px) {
+    .dashboard__stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .dashboard__activity {
+        grid-template-columns: 1fr;
+    }
+    
+    .actions__grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+  .nav__icon {
+    margin-right: 0.8rem;
+  }
+  
+  .notification-count {
+    top: 26px;
+    right: 100px;
+    width: 16px;
+    height: 16px;
+    font-size: 0.55rem;
+  }
+}
+
+@media screen and (max-width: 600px) {
+    .dashboard__stats {
+        grid-template-columns: 1fr;
+    }
+    
+    .stat__card {
+        display: flex;
+        align-items: center;
+        gap: 1.5rem;
+    }
+    
+    .stat__icon {
+        margin-bottom: 0;
+    }
+    
+    .actions__grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .event__card {
+        flex-direction: column;
+    }
+    
+    .event__date {
+        margin-right: 0;
+        margin-bottom: 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        padding: 0.5rem;
+    }
+    
+    .event__date span {
+        margin: 0 0.5rem;
+    }
+   .nav__icon {
+    margin-right: 0.5rem;
+  }
+  
+  .notification-count {
+    top: 26px;
+    right: 100px;
+    width: 15px;
+    height: 15px;
+    font-size: 0.5rem;
+  }
+}
